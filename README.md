@@ -1,4 +1,4 @@
-/<img width="2000" height="1103" alt="download" src="https://github.com/user-attachments/assets/105f0db4-7871-4cf7-9c3b-588accef454d" />
+<img width="2000" height="1103" alt="download" src="https://github.com/user-attachments/assets/105f0db4-7871-4cf7-9c3b-588accef454d" />
 
 
 # E-commerce Sales Performance and Customer Behaviour Analysis
